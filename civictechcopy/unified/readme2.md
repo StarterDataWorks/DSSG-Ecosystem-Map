@@ -38,7 +38,7 @@ The geographical distribution of AI-driven projects exhibits a clear regional im
 
 ### Interactive Map
 You can explore the global distribution interactively:
-! [Open Interactive AI Projects Map (HTML)](ai_projects_by_theme_map.html)
+! [Open Interactive AI Projects Map (HTML)](ai_projects_by_theme_map.png)
 
 ---
 
@@ -88,7 +88,7 @@ Cross-referencing top issues with organizations, cities, and start dates provide
 
 ### Supporting Summary Tables
 
-* 🔗 ![Organization vs. Issues Summary Table (HTML)](organization_issues_summary.html)
-* 🔗 ![City vs. Issues Summary Table (HTML)](city_issues_summary.html)
-* 🔗 ![UK & USA Organizations Focus (HTML)](uk_usa_organizations_summary.html)
-* 🔗 ![UK & USA Cities Focus (HTML)](uk_usa_cities_summary.html)
+* 🔗 ![Organization vs. Issues Summary Table (HTML)](organization_issues_summary.png)
+* 🔗 ![City vs. Issues Summary Table (HTML)](city_issues_summary.png)
+* 🔗 ![UK & USA Organizations Focus (HTML)](uk_usa_organizations_summary.png)
+* 🔗 ![UK & USA Cities Focus (HTML)](uk_usa_cities_summary.png)
